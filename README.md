@@ -22,6 +22,7 @@ and no internet are needed.
 | [Project Proposal](docs/Project_Proposal.pdf) | Midterm proposal: description, goals, target clients, scope |
 | [Documentation](docs/TindaTrack_Documentation.pdf) | Full documentation with flowcharts, user manual, source code and references |
 | [User Manual](docs/TindaTrack_User_Manual.pdf) | Step-by-step guide for store owners and staff |
+| [Presentation Slides](https://canva.link/jo5zpi9a0z6ezom) | Slide deck used in the project presentation (Canva) |
 
 ---
 
